@@ -1,0 +1,46 @@
+{
+  "movies": [
+    {
+      "id": "1",
+      "title": "Inception",
+      "genre": "Sci-Fi",
+      "year": 2010
+    },
+    {
+      "id": "2",
+      "title": "Pulp Fiction",
+      "genre": "Crime",
+      "year": 1994
+    },
+    {
+      "id": "3",
+      "title": "Dune",
+      "genre": "Sci-Fi",
+      "year": 2021
+    },
+    {
+      "id": "6c85",
+      "title": "Stranger Things",
+      "genre": "Sci-fi Horror",
+      "year": 2016
+    },
+    {
+      "id": "47b2",
+      "title": "It",
+      "genre": "Horror",
+      "year": 2017
+    },
+    {
+      "id": "fa8d",
+      "title": "IT Chapter-2",
+      "genre": "Horror",
+      "year": 2019
+    },
+    {
+      "id": "b6ac",
+      "title": "Frankestine",
+      "genre": "Horror",
+      "year": 2025
+    }
+  ]
+}
